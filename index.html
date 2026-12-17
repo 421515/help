@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>help.exe — System Scan</title>
+  <meta name="description" content="An old-school fake virus prank page. Nothing is installed, changed, or deleted.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23c40000'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='bold' text-anchor='middle' fill='white' font-family='Arial'%3E!%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="crt" aria-hidden="true"></div>
+
+  <!-- Fake desktop icons -->
+  <div class="desktop-icons">
+    <button class="desk-icon" type="button" data-desk="mycomputer" aria-label="My Computer">
+      <svg viewBox="0 0 32 32" width="36" height="36" aria-hidden="true">
+        <rect x="3" y="5" width="26" height="18" rx="1" fill="#c0c0c0" stroke="#000"/>
+        <rect x="5" y="7" width="22" height="14" fill="#008080"/>
+        <rect x="13" y="23" width="6" height="3" fill="#808080"/>
+        <rect x="8" y="26" width="16" height="3" fill="#c0c0c0" stroke="#000"/>
+      </svg>
+      <span>My Computer</span>
+    </button>
+    <button class="desk-icon" type="button" data-desk="recycle" aria-label="Recycle Bin">
+      <svg viewBox="0 0 32 32" width="36" height="36" aria-hidden="true">
+        <path d="M9 9h14l-2 19H11z" fill="#c0c0c0" stroke="#000"/>
+        <rect x="7" y="6" width="18" height="4" fill="#dfdfdf" stroke="#000"/>
+        <path d="M13 2h6v4h-6z" fill="#c0c0c0" stroke="#000"/>
+        <path d="M13 13v11M16 13v11M19 13v11" stroke="#808080"/>
+      </svg>
+      <span>Recycle Bin</span>
+    </button>
+    <button class="desk-icon" type="button" data-desk="help" aria-label="help.exe">
+      <svg viewBox="0 0 32 32" width="36" height="36" aria-hidden="true">
+        <circle cx="16" cy="16" r="12" fill="#c40000" stroke="#000"/>
+        <text x="16" y="22" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff" font-family="Arial">!</text>
+      </svg>
+      <span>help.exe</span>
+    </button>
+    <button class="desk-icon" type="button" data-desk="readme" aria-label="readme.txt">
+      <svg viewBox="0 0 32 32" width="36" height="36" aria-hidden="true">
+        <path d="M8 3h11l6 6v20H8z" fill="#fff" stroke="#000"/>
+        <path d="M19 3v6h6" fill="#c0c0c0" stroke="#000"/>
+        <path d="M11 14h11M11 18h11M11 22h8" stroke="#000"/>
+      </svg>
+      <span>readme.txt</span>
+    </button>
+  </div>
+
+  <!-- Main fake scanner window -->
+  <section class="window scanner" id="scanner" aria-label="help.exe system scan">
+    <div class="title-bar">
+      <span class="title">help.exe — System Scan</span>
+      <div class="title-bar-buttons">
+        <span class="win-dot" aria-hidden="true">_</span>
+        <span class="win-dot" aria-hidden="true">□</span>
+        <button type="button" data-popup-action="close-attempt" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <div class="menu-bar" aria-hidden="true">
+      <span>File</span><span>Edit</span><span>View</span><span>Help</span>
+    </div>
+    <div class="scanner-body">
+      <div class="danger">
+        <div class="danger-icon" aria-hidden="true">!</div>
+        <div>
+          <div class="danger-title">WARNING: 13,337 viruses found!</div>
+          <div class="danger-sub">Your computer is infected with <b>W32.HelpMe.Now</b></div>
+        </div>
+      </div>
+
+      <div class="file-list" id="fileList" aria-hidden="true"></div>
+
+      <div class="progress" role="progressbar" aria-label="Scan progress" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <div class="status-row">
+        <span id="statusText">Scanning C:\ ... 2% complete</span>
+        <span class="threats">Threats: <b id="threatCount">13,337</b></span>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn-primary" type="button" data-popup-action="clean">Clean Now (Recommended)</button>
+        <button type="button" data-popup-action="ignore">Ignore</button>
+      </div>
+
+      <p class="disclaimer">100% fake and harmless. This is a prank. The downloaded files are blank, and nothing is installed, changed, or deleted on your computer.</p>
+    </div>
+  </section>
+
+  <!-- Fake taskbar -->
+  <footer class="taskbar">
+    <button class="start-btn" type="button" data-popup-action="start" aria-label="Start">
+      <span class="start-flag" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      Start
+    </button>
+    <button class="task-btn" type="button">
+      <span class="task-icon" aria-hidden="true">!</span>
+      help.exe — System Scan
+    </button>
+    <div class="tray">
+      <span class="tray-dot" aria-hidden="true"></span>
+      <span id="clock">--:--</span>
+    </div>
+  </footer>
+
+  <!-- Fake blue screen -->
+  <div id="bsod" role="alert" aria-hidden="true">
+    <p>A problem has been detected and help has been shut down to prevent damage to your computer.</p>
+    <p><span class="hl">HELP_EXCEPTION_NOT_HANDLED</span></p>
+    <p>If this is the first time you've seen this Stop error screen, restart your computer. If this screen appears again, follow these steps:</p>
+    <p>Check to make sure any new hardware or software is properly installed. If this is a new installation, ask your hardware or software manufacturer for any help updates you might need.</p>
+    <p>If problems continue, disable or remove any newly installed hardware or software. Disable BIOS memory options such as caching or shadowing.</p>
+    <p>Technical information:</p>
+    <p>*** STOP: 0x000000HE (0xHELP0001, 0x00001337, 0x00000000, 0xFFFFFFFF)</p>
+    <p>Beginning dump of physical memory</p>
+    <p id="dumpLine">Dumping physical memory to disk: <span id="dumpPct">0</span>%</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
