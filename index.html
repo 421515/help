@@ -53,8 +53,8 @@
     <div class="title-bar">
       <span class="title">help.exe — System Scan</span>
       <div class="title-bar-buttons">
-        <span class="win-dot" aria-hidden="true">_</span>
-        <span class="win-dot" aria-hidden="true">□</span>
+        <button type="button" data-scan="min" aria-label="Minimize">_</button>
+        <button type="button" data-scan="max" aria-label="Maximize">□</button>
         <button type="button" data-popup-action="close-attempt" aria-label="Close">✕</button>
       </div>
     </div>
@@ -86,7 +86,7 @@
         <button type="button" data-popup-action="ignore">Ignore</button>
       </div>
 
-      <p class="disclaimer">100% fake and harmless. This is a prank. The downloaded files are blank, and nothing is installed, changed, or deleted on your computer.</p>
+      <p class="disclaimer">100% fake and harmless. This is a prank. The downloaded files are blank, the password prompt is fake, and nothing is installed, saved, changed, or deleted on your computer.</p>
     </div>
   </section>
 
@@ -96,9 +96,9 @@
       <span class="start-flag" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
       Start
     </button>
-    <button class="task-btn" type="button">
+    <button class="task-btn" type="button" data-popup-action="task" aria-label="help.exe System Scan window">
       <span class="task-icon" aria-hidden="true">!</span>
-      help.exe — System Scan
+      <span class="task-label">help.exe — System Scan</span>
     </button>
     <div class="tray">
       <span class="tray-dot" aria-hidden="true"></span>
